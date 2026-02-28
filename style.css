@@ -1,0 +1,129 @@
+.container{
+    background-color: black;
+    height: 80px;
+    
+
+}
+body{
+    background-color: beige ;
+}
+a{
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+}
+a:hover{
+    color: rgb(224, 152, 152);
+}
+img{
+    border: 1px solid black;
+    border-radius: 4px;
+
+}
+.H1{
+    color: white;
+}
+.container2{
+background-color: white;
+margin-top: 20px;
+height: 300px;
+padding-left: 30px;
+
+}
+
+      
+.H2{
+    color: black;      
+}
+p{
+    color: black;
+}
+.container3{
+    background-color: white;
+    height:250px;
+    padding-left: 30px;
+    margin-top: 20px;
+
+}
+
+footer{
+    background-color: black;
+    color: white;
+    border: 2px solid white;
+    height: 50px;
+    padding-top: 10px;
+}
+.H3{
+    padding-top: 30px;
+}
+
+h6{
+    display: inline-block;
+    border: 1px solid black;
+    font-size: medium;
+    padding-left: 3px;
+    padding-right: 3px;
+    margin-left: 4px;
+}
+.container4{
+    background-color: white;
+    height:120px;
+    padding-left: 40px;
+    padding-top: 30px;
+    margin-top: 20px;
+    border-radius: 30px;
+    
+
+}
+.container5{
+     background-color: white;
+    height:120px;
+    padding-left: 40px;
+    padding-top: 30px;
+    margin-top: 20px;
+    border-radius: 30px;
+}
+.itex{
+     background-color: white;
+    height:100px;
+    padding-left:40px ;
+     padding-top: 10px;
+     margin-top: 20px;
+     border-radius: 30px;
+}
+.container7{
+    background-color: white;
+    height:100px;
+    padding-left:40px ;
+     padding-top: 10px;
+     margin-top: 20px;
+     border-radius: 30px;
+}
+.Take{
+    height: 350px; 
+    width: 1250px;
+    background-color: white;
+    margin-top: 20px;
+    font-size: larger;
+    padding-left: 40px;
+    padding-top: 10px;
+    
+    
+}
+
+input{
+    width:1200px;
+    height: 45px;
+    margin-top: 10px;
+}
+textarea{
+    width: 1200px;
+    height:45px ;
+    margin-top: 10px;
+}
+button{
+    background-color: black;
+    color: white;
+    margin-top: 10px;
+    
+}
